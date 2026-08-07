@@ -19,13 +19,7 @@ const acessos = [
     descricao:
       "Encontre um participante por e-mail ou CPF quando o QR não estiver disponível.",
   },
-  {
-    href: "/admin",
-    icon: Settings,
-    titulo: "Painel administrativo",
-    descricao:
-      "Sincronize pedidos do WooCommerce e dispare os e-mails com QR Code.",
-  },
+ 
 ];
 
 export default function Home() {
@@ -62,7 +56,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-2">
             {acessos.map(({ href, icon: Icon, titulo, descricao }) => (
               <Link key={href} href={href} className="group">
                 <Card className="flex h-full flex-col sm:flex-row items-start sm:items-center gap-4 border-border/70 p-4 transition-all duration-200 hover:border-primary/50 hover:bg-secondary/40 hover:shadow-lg">
